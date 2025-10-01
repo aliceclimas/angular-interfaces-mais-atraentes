@@ -1,0 +1,33 @@
+{
+  "tarefas": [
+    {},
+    {
+      "id": 1,
+      "descricao": "Alimentar o cachorro",
+      "statusFinalizado": false,
+      "categoria": "Casa",
+      "prioridade": "Alta"
+    },
+    {
+      "id": 2,
+      "descricao": "Limpar a casa",
+      "statusFinalizado": false,
+      "categoria": "Casa",
+      "prioridade": "Normal"
+    },
+    {
+      "id": 3,
+      "descricao": "Limpar a casa",
+      "categoria": "Casa",
+      "statusFinalizado": false,
+      "prioridade": "Alta"
+    },
+    {
+      "id": 4,
+      "descricao": "Estudar pra prova",
+      "categoria": "Estudos",
+      "statusFinalizado": false,
+      "prioridade": "Alta"
+    }
+  ]
+}
